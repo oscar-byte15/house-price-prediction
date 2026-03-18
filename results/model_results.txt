@@ -1,0 +1,28 @@
+House Price Prediction - Model Results
+
+Linear Regression
+------------------
+MAE: 21768.67
+RMSE: 36307.12
+R2: 0.8281
+
+Interpretation:
+The model predicts house prices with an average error of approximately $21,768.
+It explains about 82.8% of the variance in house prices.
+
+--------------------------------------------------
+
+Random Forest
+------------------
+MAE: 18293.24
+RMSE: 28711.20
+R2: 0.8925
+
+Interpretation:
+The Random Forest model significantly improves prediction accuracy, reducing the average error to approximately $18,293.
+It explains about 89.3% of the variance in house prices, indicating strong predictive performance.
+
+--------------------------------------------------
+
+Conclusion:
+Random Forest outperforms Linear Regression in all evaluation metrics, suggesting that non-linear models are better suited for predicting house prices in this dataset.
